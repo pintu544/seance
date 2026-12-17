@@ -23,7 +23,7 @@ post says so plainly.
 
 ## Gemma setup used (reused, not newly invented)
 - **Model: `gemma3:4b`, served by Ollama on `http://localhost:11434`.**
-  This is the exact setup from Pintu's Week 3 entry (Ledger Sloth):
+  This is the exact setup from the maintainer's Week 3 entry (Ledger Sloth):
   same model name, same localhost-only HTTP API, no SDK (plain fetch).
 - The weights were already on this machine
   (`~/.ollama/models`, 3.2 GB, cached 2026-10-20). No weights were
@@ -76,7 +76,7 @@ post says so plainly.
   project code). The app is one fresh file written for Week 4.
 - **Screenshots:** the post draft marks screenshot slots explicitly.
   The transcript in `transcript.md` is a real captured run, not a
-  mock-up. If Pintu wants images for the post, they must be taken from
+  mock-up. If the maintainer wants images for the post, they must be taken from
   a real run of this app.
 
 ## Out of scope (deliberately)
